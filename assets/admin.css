@@ -1,0 +1,33 @@
+.mivacb-wrap{max-width:1180px}
+.mivacb-lead{font-size:14px;color:#50575e}
+.mivacb-layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;align-items:start}
+.mivacb-card{background:#fff;border:1px solid #dcdcde;border-radius:12px;padding:6px 22px 18px;margin:16px 0}
+.mivacb-card h2{font-size:15px;margin:16px 0 12px}
+.mivacb-row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-top:1px solid #f0f0f1}
+.mivacb-row:first-of-type{border-top:0}
+.mivacb-row>label,.mivacb-rl{font-weight:600}
+.mivacb-row .description{margin-top:6px}
+.mivacb-seg{justify-self:start;display:inline-flex;background:#f0f0f1;border-radius:9px;padding:3px;gap:3px}
+.mivacb-seg label{margin:0}
+.mivacb-seg input{position:absolute;opacity:0;pointer-events:none}
+.mivacb-seg span{display:block;padding:6px 14px;border-radius:7px;cursor:pointer;color:#50575e}
+.mivacb-seg input:checked+span{background:#fff;color:#1d2327;box-shadow:0 1px 2px rgba(0,0,0,.12);font-weight:600}
+.mivacb-seg input:focus-visible+span{outline:2px solid #2271b1}
+.mivacb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px 18px}
+.mivacb-field label{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:6px}
+.mivacb-field label small{color:#8c8f94;font-weight:400;margin-inline-start:auto}
+.mivacb-field input{width:100%;padding:6px 10px;border-radius:8px}
+.mivacb-ic{width:26px;height:26px;border-radius:50%;display:inline-grid;place-items:center;color:#fff}
+.mivacb-ic svg{width:15px;height:15px}
+
+.mivacb-preview-col{position:sticky;top:46px;margin-top:16px}
+.mivacb-preview-box{position:relative;height:640px;border-radius:14px;border:1px solid #dcdcde;background:repeating-linear-gradient(45deg,#f6f7f7 0 10px,#f0f0f1 10px 20px);overflow:hidden}
+.mivacb-preview-tag{position:absolute;top:12px;left:12px;background:#fff;border:1px solid #dcdcde;border-radius:999px;padding:2px 10px;font-size:12px;color:#50575e}
+.mivacb.mivacb--preview{position:absolute;bottom:18px}
+.mivacb--preview.mivacb--right{right:18px}
+.mivacb--preview.mivacb--left{left:18px}
+.mivacb--preview .mivacb__panel{width:310px}
+.mivacb--preview .mivacb__label{opacity:1!important;transform:none!important}
+.mivacb--preview ul.mivacb__list{max-height:440px}
+
+@media (max-width:1100px){.mivacb-layout{grid-template-columns:1fr}.mivacb-preview-col{position:static}}

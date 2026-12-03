@@ -1,0 +1,133 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Miva Contact Button 1.2.0\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: miva-contact-button\n"
+
+msgid "All in brand color"
+msgstr "همه به رنگ سازمانی"
+
+msgid "Bale"
+msgstr "بله"
+
+msgid "Bottom left"
+msgstr "پایین چپ"
+
+msgid "Bottom right"
+msgstr "پایین راست"
+
+msgid "Brand color"
+msgstr "رنگ سازمانی"
+
+msgid "Button label"
+msgstr "متن کنار دکمه"
+
+msgid "Button position"
+msgstr "جای دکمه"
+
+msgid "Choose one of the options below"
+msgstr "یکی از راه‌های زیر را انتخاب کنید"
+
+msgid "Color and appearance"
+msgstr "رنگ و ظاهر"
+
+msgid "Contact Button"
+msgstr "دکمه تماس"
+
+msgid "Contact channels"
+msgstr "راه‌های ارتباطی"
+
+msgid "Contact us"
+msgstr "راه‌های ارتباط با ما"
+
+msgid "Display"
+msgstr "نمایش"
+
+msgid "Each app's color"
+msgstr "رنگ هر اپ"
+
+msgid "Eitaa"
+msgstr "ایتا"
+
+msgid "Enter usernames without @; a full profile link also works. Phone numbers can use Persian or English digits."
+msgstr "آیدی را بدون @ وارد کنید؛ لینک کامل پروفایل هم قبول است. شماره‌ها با ارقام فارسی یا انگلیسی پذیرفته می‌شوند."
+
+msgid "Enter your brand color (e.g. #0a7cff). Text on the button switches to white or black automatically to stay readable."
+msgstr "کد رنگ برندتان را وارد کنید (مثلاً ‎#0a7cff). رنگ متن روی دکمه خودکار سفید یا مشکی انتخاب می‌شود تا خوانا بماند."
+
+msgid "Every channel you fill in appears in the panel. Changes show up in the preview right away."
+msgstr "هر راه ارتباطی که پر کنید در پنل نمایش داده می‌شود. تغییرات را همین‌جا در پیش‌نمایش می‌بینید."
+
+msgid "Floating Contact Button"
+msgstr "دکمه تماس شناور"
+
+msgid "Floating contact button for WhatsApp, Telegram, Instagram, Eitaa, Bale, Rubika, Soroush Plus, SMS and phone calls, in your brand color."
+msgstr "دکمه‌ی شناور تماس از میواوب: واتس‌اپ، تلگرام، اینستاگرام، ایتا، بله، روبیکا، سروش‌پلاس، پیامک و تماس تلفنی در یک پنل شیک، همرنگ برند شما."
+
+msgid "How can we help you?"
+msgstr "چطور می‌توانیم کمکتان کنیم؟"
+
+msgid "Icon colors"
+msgstr "رنگ آیکون‌ها"
+
+msgid "Instagram"
+msgstr "اینستاگرام"
+
+msgid "Message us"
+msgstr "پیام بدهید"
+
+msgid "Miva Contact Button – Floating Chat for WhatsApp, Telegram, Eitaa & Bale"
+msgstr "دکمه تماس شناور؛ واتساپ، تلگرام، ایتا، بله و روبیکا"
+
+msgid "Miva Web"
+msgstr "میواوب"
+
+msgid "Number"
+msgstr "شماره"
+
+msgid "Panel subtitle"
+msgstr "زیرعنوان پنل"
+
+msgid "Panel title"
+msgstr "عنوان پنل"
+
+msgid "Phone call"
+msgstr "تماس تلفنی"
+
+msgid "Preview"
+msgstr "پیش‌نمایش"
+
+msgid "Rubika"
+msgstr "روبیکا"
+
+msgid "SMS"
+msgstr "پیامک"
+
+msgid "Save settings"
+msgstr "ذخیره تنظیمات"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Show the button on the site"
+msgstr "دکمه روی سایت نمایش داده شود"
+
+msgid "Shown next to the button on desktop. Leave empty to show only the button."
+msgstr "در دسکتاپ کنار دکمه نمایش داده می‌شود. خالی بگذارید تا فقط دکمه دیده شود."
+
+msgid "Soroush Plus"
+msgstr "سروش پلاس"
+
+msgid "Telegram"
+msgstr "تلگرام"
+
+msgid "Username"
+msgstr "آیدی"
+
+msgid "WhatsApp"
+msgstr "واتس‌اپ"
+
